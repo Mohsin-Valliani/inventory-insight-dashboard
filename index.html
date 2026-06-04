@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inventory Insight Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Inventory Insight Dashboard</h1>
+    <p>Track products, inventory value, and low-stock items in one place.</p>
+  </header>
+
+  <main>
+    <section class="stats">
+      <div class="card">
+        <h2 id="totalProducts">0</h2>
+        <p>Total Products</p>
+      </div>
+      <div class="card">
+        <h2 id="inventoryValue">$0</h2>
+        <p>Inventory Value</p>
+      </div>
+      <div class="card warning">
+        <h2 id="lowStockCount">0</h2>
+        <p>Low Stock Items</p>
+      </div>
+    </section>
+
+    <section class="controls">
+      <input type="text" id="searchInput" placeholder="Search by product or category" />
+      <button onclick="loadProducts()">Search</button>
+      <button onclick="clearSearch()">Clear</button>
+    </section>
+
+    <section class="form-section">
+      <h2>Add Product</h2>
+      <form id="productForm">
+        <input type="text" id="name" placeholder="Product Name" required />
+        <input type="text" id="category" placeholder="Category" required />
+        <input type="number" id="price" placeholder="Price" step="0.01" required />
+        <input type="number" id="stock" placeholder="Stock" required />
+        <input type="number" id="reorderLevel" placeholder="Reorder Level" required />
+        <button type="submit">Add Product</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Products</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Category</th>
+            <th>Price</th>
+            <th>Stock</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="productTable"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

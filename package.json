@@ -1,0 +1,23 @@
+{
+  "name": "inventory-insight-dashboard",
+  "version": "1.0.0",
+  "description": "A full-stack inventory dashboard for small business product tracking.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "inventory",
+    "dashboard",
+    "rest-api",
+    "javascript"
+  ],
+  "author": "Mohsin Valliani",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

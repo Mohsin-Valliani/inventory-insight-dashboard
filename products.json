@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Hydrating Shampoo",
+    "category": "Hair Care",
+    "price": 12.99,
+    "stock": 24,
+    "reorderLevel": 10
+  },
+  {
+    "id": 2,
+    "name": "Matte Lipstick",
+    "category": "Cosmetics",
+    "price": 8.99,
+    "stock": 7,
+    "reorderLevel": 10
+  },
+  {
+    "id": 3,
+    "name": "Face Moisturizer",
+    "category": "Skin Care",
+    "price": 15.5,
+    "stock": 18,
+    "reorderLevel": 8
+  },
+  {
+    "id": 4,
+    "name": "Beard Oil",
+    "category": "Men's Grooming",
+    "price": 11.25,
+    "stock": 5,
+    "reorderLevel": 6
+  }
+]
