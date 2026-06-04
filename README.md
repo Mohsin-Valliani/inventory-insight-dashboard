@@ -57,10 +57,6 @@ npm start
 http://localhost:3000
 ```
 
-## Screenshots
-
-Add screenshots of the dashboard here after running the project.
-
 ## What I Learned
 
 - How to build REST API endpoints with Express.js
